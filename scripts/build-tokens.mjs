@@ -7,7 +7,7 @@
  *   dist/js/tokens.esm.js         — ESM token object
  *   dist/js/tokens.cjs.js         — CJS token object
  *   dist/js/tokens.d.ts           — TypeScript declarations
- *   dist/react-native/theme.ts    — RN women theme object
+ *   dist/react-native/theme.ts    — RN women theme objects, light and dark
  *
  * Run with: `npm run build:tokens` (or `node scripts/build-tokens.mjs`).
  */
@@ -23,6 +23,7 @@ const PRIMITIVES = ['color', 'space', 'radius', 'typography', 'shadow'].map((n) 
   `tokens/primitives/${n}.json`
 );
 const SEMANTIC_CORE = 'tokens/semantic/core.json';
+const SEMANTIC_DARK = 'tokens/semantic/core-dark.json';
 const SEMANTIC_TYPE = 'tokens/semantic/typography.json';
 const COMPONENTS = ['button', 'chart'].map((n) => `tokens/components/${n}.json`);
 
@@ -164,6 +165,22 @@ const buildNested = (flatMap) => {
 };
 
 const baseObj = buildNested(resolvedBase);
+
+// Dark: the same tree with core-dark.json on top. It only declares what
+// changes, so every other token (space, type, primitives) is shared.
+const semanticDark = readJson(SEMANTIC_DARK);
+const darkPaths = new Set([...walk(semanticDark)].map(({ path }) => path.join('.')));
+const missing = [...walk(semanticCore)].map(({ path }) => path.join('.')).filter((k) => !darkPaths.has(k));
+if (missing.length) throw new Error(`core-dark.json has no dark value for ${missing.join(', ')}`);
+const darkTree = merge(baseTree, semanticDark);
+const flatDark = new Map();
+for (const { path, value } of walk(darkTree)) flatDark.set(path.join('.'), String(value));
+const resolvedDark = new Map();
+for (const [k, v] of flatDark) resolvedDark.set(k, resolveRefs(v, flatDark));
+for (const [k, v] of resolvedDark) {
+  if (/\{[\w.-]+\}/.test(v)) throw new Error(`core-dark.json: ${k} points at a token that does not exist (${v})`);
+}
+const darkObj = buildNested(resolvedDark);
 const baseJson = JSON.stringify(baseObj, null, 2);
 
 writeFile(
@@ -201,10 +218,19 @@ const rnThemeBody = [
   '',
   'export const womenTheme = ' + JSON.stringify(baseObj, null, 2) + ' as const;',
   '',
-  'export type LiraTheme = typeof womenTheme;',
+  'export const womenDarkTheme = ' + JSON.stringify(darkObj, null, 2) + ' as const;',
+  '',
+  '/** Literal hex types widened to string, so the light and the dark theme share one type. */',
+  'type Widen<T> = T extends string ? string : T extends number ? number : { readonly [K in keyof T]: Widen<T[K]> };',
+  '',
+  'export type LiraTheme = Widen<typeof womenTheme>;',
   'export type LiraThemeName = "women";',
+  'export type LiraColorScheme = "light" | "dark";',
   '',
   'export const themes = { women: womenTheme } as const;',
+  '',
+  '/** One theme per colour scheme, for the women app. */',
+  'export const womenThemes: Record<LiraColorScheme, LiraTheme> = { light: womenTheme, dark: womenDarkTheme };',
   '',
   'export default themes;',
   '',

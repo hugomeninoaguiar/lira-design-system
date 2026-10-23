@@ -61,6 +61,11 @@
       "tabInactive":   { "value": "{color.neutral.300}" },
       "tabBackground": { "value": "{color.neutral.0}" }
     },
+    "control": {
+      "$description": "Interruptor (AppToggle). O botão desligado e a pista desligada; ligado, a pista é action.primary e o botão text.onPrimary.",
+      "track": { "value": "{color.neutral.100}" },
+      "knob":  { "value": "{color.neutral.0}" }
+    },
     "overlay": {
       "scrim": { "value": "rgba(0, 0, 0, 0.5)" }
     }

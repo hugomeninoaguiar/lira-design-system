@@ -1,0 +1,81 @@
+{
+  "$description": "Modo escuro da app móvel Lira for Women. Sobrepõe-se ao core.json: só declara o que muda. Entra no build como womenDarkTheme. A acção principal inverte-se, menta sobre o verde do logótipo, que é exactamente o ícone da app.",
+  "semantic": {
+    "background": {
+      "app":     { "value": "{color.night.950}" },
+      "surface": { "value": "{color.night.900}" },
+      "subtle":  { "value": "{color.night.850}" }
+    },
+    "text": {
+      "primary":   { "value": "{color.night.50}" },
+      "secondary": { "value": "{color.night.200}" },
+      "onPrimary": { "value": "{color.green.500}" }
+    },
+    "border": {
+      "default": { "value": "{color.night.800}" },
+      "focus":   { "value": "{color.green.300}" }
+    },
+    "action": {
+      "primary":     { "value": "{color.green.300}" },
+      "primarySoft": { "value": "{color.nightTint.green}" },
+      "destructive": { "value": "{color.dustyRed.200}" }
+    },
+    "feedback": {
+      "success": {
+        "fg": { "value": "{color.green.300}" },
+        "bg": { "value": "{color.nightTint.green}" }
+      },
+      "error": {
+        "fg": { "value": "{color.dustyRed.200}" },
+        "bg": { "value": "{color.nightTint.red}" }
+      },
+      "info": {
+        "fg": { "value": "{color.nightInk.blue}" },
+        "bg": { "value": "{color.nightTint.blue}" }
+      }
+    },
+    "accent": {
+      "primary": { "value": "{color.purple.300}" },
+      "subtle":  { "value": "{color.nightTint.purple}" }
+    },
+    "data": {
+      "energy": {
+        "empty":  { "value": "{color.night.700}" },
+        "level1": { "value": "{color.dustyRed.400}" },
+        "level2": { "value": "{color.amber.500}" },
+        "level3": { "value": "{color.nightInk.amber}" },
+        "level4": { "value": "{color.green.300}" },
+        "level5": { "value": "{color.nightInk.green}" }
+      }
+    },
+    "cycle": {
+      "surface":          { "value": "{color.night.900}" },
+      "border":           { "value": "{color.night.800}" },
+      "confidenceHigh":   { "value": "{color.green.300}" },
+      "confidenceMedium": { "value": "{color.amber.300}" },
+      "confidenceLow":    { "value": "{color.dustyRed.200}" },
+      "icon":             { "value": "{color.purple.300}" }
+    },
+    "navigation": {
+      "tabActive":     { "value": "{color.green.300}" },
+      "tabInactive":   { "value": "{color.night.300}" },
+      "tabBackground": { "value": "{color.night.900}" }
+    },
+    "control": {
+      "track": { "value": "{color.night.700}" },
+      "knob":  { "value": "{color.night.50}" }
+    },
+    "overlay": {
+      "scrim": { "value": "rgba(0, 0, 0, 0.65)" }
+    }
+  },
+  "chart": {
+    "consumer": {
+      "stroke": { "value": "{color.green.300}" },
+      "area":   { "value": "{color.nightTint.green}" },
+      "grid":   { "value": "{color.night.800}" },
+      "axis":   { "value": "{color.night.200}" },
+      "label":  { "value": "{color.night.200}" }
+    }
+  }
+}

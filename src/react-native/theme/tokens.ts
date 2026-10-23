@@ -4,15 +4,19 @@
  */
 export {
   womenTheme,
+  womenDarkTheme,
+  womenThemes,
   themes,
   type LiraTheme,
   type LiraThemeName,
+  type LiraColorScheme,
 } from '../../../dist/react-native/theme';
 
 import { womenTheme } from '../../../dist/react-native/theme';
 
 // Backwards-compatible flat exports for existing call sites.
-// Prefer `useLiraTheme()` in new code; these are stable shortcuts.
+// These are the LIGHT values and never change with the colour scheme.
+// Anything that must follow dark mode reads `useLiraTheme()` instead.
 export const colors = womenTheme.color;
 export const semantic = womenTheme.semantic;
 export const space = womenTheme.space;

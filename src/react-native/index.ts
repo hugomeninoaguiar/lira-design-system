@@ -19,9 +19,12 @@ export {
   LiraThemeProvider,
   useLiraTheme,
   useLiraThemeName,
+  useLiraColorScheme,
 } from './theme/ThemeProvider';
 export {
   womenTheme,
+  womenDarkTheme,
+  womenThemes,
   themes,
   colors,
   semantic,
@@ -33,4 +36,5 @@ export {
   shadow,
   type LiraTheme,
   type LiraThemeName,
+  type LiraColorScheme,
 } from './theme/tokens';

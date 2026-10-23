@@ -72,6 +72,27 @@ export declare const tokens: {
       readonly "700": "#2E3833";
       readonly "900": "#17211D";
     };
+    readonly night: {
+      readonly "50": "#DDE6E1";
+      readonly "200": "#A3B3AC";
+      readonly "300": "#8FA199";
+      readonly "700": "#3A4A43";
+      readonly "800": "#2C3A34";
+      readonly "850": "#222E29";
+      readonly "900": "#18221E";
+      readonly "950": "#101815";
+    };
+    readonly nightTint: {
+      readonly green: "#1F3329";
+      readonly red: "#3A2428";
+      readonly purple: "#2A2540";
+      readonly blue: "#1C2A3A";
+    };
+    readonly nightInk: {
+      readonly blue: "#A9C3E3";
+      readonly amber: "#E3D3A0";
+      readonly green: "#4FA37A";
+    };
     readonly data: {
       readonly blue: {
         readonly "100": "#DDE9F8";
@@ -239,6 +260,10 @@ export declare const tokens: {
       readonly tabActive: "#1E3A2E";
       readonly tabInactive: "#5D6C74";
       readonly tabBackground: "#FFFFFF";
+    };
+    readonly control: {
+      readonly track: "#E8EEF0";
+      readonly knob: "#FFFFFF";
     };
     readonly overlay: {
       readonly scrim: "rgba(0, 0, 0, 0.5)";

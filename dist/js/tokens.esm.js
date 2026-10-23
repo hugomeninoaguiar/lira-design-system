@@ -72,6 +72,27 @@ export const tokens = {
       "700": "#2E3833",
       "900": "#17211D"
     },
+    "night": {
+      "50": "#DDE6E1",
+      "200": "#A3B3AC",
+      "300": "#8FA199",
+      "700": "#3A4A43",
+      "800": "#2C3A34",
+      "850": "#222E29",
+      "900": "#18221E",
+      "950": "#101815"
+    },
+    "nightTint": {
+      "green": "#1F3329",
+      "red": "#3A2428",
+      "purple": "#2A2540",
+      "blue": "#1C2A3A"
+    },
+    "nightInk": {
+      "blue": "#A9C3E3",
+      "amber": "#E3D3A0",
+      "green": "#4FA37A"
+    },
     "data": {
       "blue": {
         "100": "#DDE9F8",
@@ -239,6 +260,10 @@ export const tokens = {
       "tabActive": "#1E3A2E",
       "tabInactive": "#5D6C74",
       "tabBackground": "#FFFFFF"
+    },
+    "control": {
+      "track": "#E8EEF0",
+      "knob": "#FFFFFF"
     },
     "overlay": {
       "scrim": "rgba(0, 0, 0, 0.5)"

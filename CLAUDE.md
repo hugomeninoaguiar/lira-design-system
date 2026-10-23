@@ -81,6 +81,15 @@ Cuidado com o `tailwind.config.ts` do site em particular: ele corre em Tailwind 
 que não gera classe nenhuma a partir de uma chave em camelCase e falha em
 silêncio, sem erro na build. Os nomes têm de sair em kebab-case.
 
+## O modo escuro da app móvel
+
+`tokens/semantic/core-dark.json` é o par escuro do `core.json` e entra no build
+como `womenDarkTheme`. Só declara o que muda. **Um token novo no `core.json`
+tem de entrar também no `core-dark.json`**, senão o build falha de propósito:
+um token sem valor escuro mostraria a cor clara no escuro sem ninguém dar por
+isso. As primitivas `night`, `nightTint` e `nightInk` são só deste tema e não
+se espelham no site, que não tem modo escuro.
+
 ## A app móvel instala de main, sem versão fixa
 
 O `package.json` da app móvel tem

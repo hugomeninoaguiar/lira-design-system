@@ -196,6 +196,18 @@ Compact progress dots for onboarding / multi-step flows.
 />
 ```
 
+## Dark mode
+
+The women app has a light and a dark scheme. The app decides which one (system setting or the user's choice) and passes it in:
+
+```tsx
+<LiraThemeProvider colorScheme={scheme}>
+```
+
+Everything that reads `useLiraTheme()` follows it, as long as styles are built from the theme inside the component (`useMemo(() => makeStyles(theme), [theme])`). A `StyleSheet.create` at module level, a hex written by hand, or the flat `colors` / `semantic` exports stay light forever. `useLiraColorScheme()` is there for what a token cannot carry, such as the status bar style or `keyboardAppearance`.
+
+The dark values live in `tokens/semantic/core-dark.json`. A token added to `core.json` must also be added there, or the build fails.
+
 ## Reading tokens directly
 
 For custom views (SVG, animation, anything not yet componentized):

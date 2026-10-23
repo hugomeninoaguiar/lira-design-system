@@ -27,7 +27,11 @@ export function AppToggle({
 
   const trackBg = anim.interpolate({
     inputRange: [0, 1],
-    outputRange: [theme.semantic.background.subtle, theme.semantic.action.primary],
+    outputRange: [theme.semantic.control.track, theme.semantic.action.primary],
+  });
+  const knobBg = anim.interpolate({
+    inputRange: [0, 1],
+    outputRange: [theme.semantic.control.knob, theme.semantic.text.onPrimary],
   });
   const knobX = anim.interpolate({ inputRange: [0, 1], outputRange: [2, 22] });
 
@@ -46,7 +50,7 @@ export function AppToggle({
             styles.knob,
             {
               left: knobX,
-              backgroundColor: theme.semantic.background.surface,
+              backgroundColor: knobBg,
               shadowColor: theme.shadow.color,
             },
           ]}
