@@ -8,7 +8,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com), and we follow
 ### Added
 
 - **Dark mode for Women · Mobile.** `tokens/semantic/core-dark.json` sits on top of `core.json` and only declares what changes. The build emits `womenDarkTheme` next to `womenTheme`, and `womenThemes.light` / `womenThemes.dark`. `LiraThemeProvider` takes `colorScheme="light" | "dark"`, and `useLiraColorScheme()` reads it back. In the dark, the primary action is mint on the logo's dark green, which is the app icon itself.
-- **`color.night`, `color.nightTint`, `color.nightInk`.** Primitives for the dark scheme only. Green tinted near black, never pure black, and off white text, never pure white. Not mirrored to the website, which has no dark mode.
+- **`color.night`, `color.nightTint`, `color.nightInk`.** Primitives for the dark scheme only. Graphite, a near neutral dark grey with a cool hint, never pure black, and off white text, never pure white. Not mirrored to the website, which has no dark mode.
 - **`semantic.control.track` / `semantic.control.knob`** for `AppToggle`. In the dark the off state needed its own colours to be visible; in the light the values are the ones it already had.
 
 ### Changed

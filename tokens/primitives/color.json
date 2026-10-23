@@ -73,22 +73,22 @@
       "900": { "value": "#17211D", "$description": "Cool neutral primary text reference" }
     },
     "night": {
-      "$description": "Modo escuro da app móvel, e só dela. Neutros escuros com o matiz verde do campo do logótipo, para o escuro não ser preto puro nem o texto branco puro: menos brilho e menos encandeamento para quem tem hipersensibilidade sensorial. Nenhuma outra superfície usa esta escala, por isso não se espelha no lira-website nem no tailwind.config.ts.",
-      "50":  { "value": "#DDE6E1", "$description": "Texto principal no escuro. Não é branco puro de propósito" },
-      "200": { "value": "#A3B3AC", "$description": "Texto secundário no escuro" },
-      "300": { "value": "#8FA199", "$description": "Separador inactivo no escuro" },
-      "700": { "value": "#3A4A43", "$description": "Vazio de energia, contornos fortes" },
-      "800": { "value": "#2C3A34", "$description": "Contorno por omissão" },
-      "850": { "value": "#222E29", "$description": "Superfície discreta" },
-      "900": { "value": "#18221E", "$description": "Superfície, cartões" },
-      "950": { "value": "#101815", "$description": "Fundo da app" }
+      "$description": "Modo escuro da app móvel, e só dela. Grafite, cinzentos escuros quase neutros com um toque frio, para o verde ficar só onde quer dizer alguma coisa (acções, separador activo, progresso). O escuro nunca é preto puro nem o texto branco puro: menos brilho e menos encandeamento para quem tem hipersensibilidade sensorial. Nenhuma outra superfície usa esta escala, por isso não se espelha no lira-website nem no tailwind.config.ts.",
+      "50":  { "value": "#E2E6E4", "$description": "Texto principal no escuro. Não é branco puro de propósito" },
+      "200": { "value": "#A4ACA9", "$description": "Texto secundário no escuro" },
+      "300": { "value": "#8E9693", "$description": "Separador inactivo no escuro" },
+      "700": { "value": "#424846", "$description": "Vazio de energia, contornos fortes" },
+      "800": { "value": "#313636", "$description": "Contorno por omissão" },
+      "850": { "value": "#252929", "$description": "Superfície discreta" },
+      "900": { "value": "#1B1E1E", "$description": "Superfície, cartões" },
+      "950": { "value": "#121414", "$description": "Fundo da app" }
     },
     "nightTint": {
       "$description": "Fundos tingidos para o modo escuro, o par escuro dos 100 de cada matiz.",
-      "green":  { "value": "#1F3329" },
-      "red":    { "value": "#3A2428" },
-      "purple": { "value": "#2A2540" },
-      "blue":   { "value": "#1C2A3A" }
+      "green":  { "value": "#1F2B27" },
+      "red":    { "value": "#352527" },
+      "purple": { "value": "#26243A" },
+      "blue":   { "value": "#1D2632" }
     },
     "nightInk": {
       "$description": "Tons que só existem para se lerem sobre o escuro.",

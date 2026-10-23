@@ -73,20 +73,20 @@ export declare const tokens: {
       readonly "900": "#17211D";
     };
     readonly night: {
-      readonly "50": "#DDE6E1";
-      readonly "200": "#A3B3AC";
-      readonly "300": "#8FA199";
-      readonly "700": "#3A4A43";
-      readonly "800": "#2C3A34";
-      readonly "850": "#222E29";
-      readonly "900": "#18221E";
-      readonly "950": "#101815";
+      readonly "50": "#E2E6E4";
+      readonly "200": "#A4ACA9";
+      readonly "300": "#8E9693";
+      readonly "700": "#424846";
+      readonly "800": "#313636";
+      readonly "850": "#252929";
+      readonly "900": "#1B1E1E";
+      readonly "950": "#121414";
     };
     readonly nightTint: {
-      readonly green: "#1F3329";
-      readonly red: "#3A2428";
-      readonly purple: "#2A2540";
-      readonly blue: "#1C2A3A";
+      readonly green: "#1F2B27";
+      readonly red: "#352527";
+      readonly purple: "#26243A";
+      readonly blue: "#1D2632";
     };
     readonly nightInk: {
       readonly blue: "#A9C3E3";

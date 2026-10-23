@@ -74,20 +74,20 @@ export const womenTheme = {
       "900": "#17211D"
     },
     "night": {
-      "50": "#DDE6E1",
-      "200": "#A3B3AC",
-      "300": "#8FA199",
-      "700": "#3A4A43",
-      "800": "#2C3A34",
-      "850": "#222E29",
-      "900": "#18221E",
-      "950": "#101815"
+      "50": "#E2E6E4",
+      "200": "#A4ACA9",
+      "300": "#8E9693",
+      "700": "#424846",
+      "800": "#313636",
+      "850": "#252929",
+      "900": "#1B1E1E",
+      "950": "#121414"
     },
     "nightTint": {
-      "green": "#1F3329",
-      "red": "#3A2428",
-      "purple": "#2A2540",
-      "blue": "#1C2A3A"
+      "green": "#1F2B27",
+      "red": "#352527",
+      "purple": "#26243A",
+      "blue": "#1D2632"
     },
     "nightInk": {
       "blue": "#A9C3E3",
@@ -459,20 +459,20 @@ export const womenDarkTheme = {
       "900": "#17211D"
     },
     "night": {
-      "50": "#DDE6E1",
-      "200": "#A3B3AC",
-      "300": "#8FA199",
-      "700": "#3A4A43",
-      "800": "#2C3A34",
-      "850": "#222E29",
-      "900": "#18221E",
-      "950": "#101815"
+      "50": "#E2E6E4",
+      "200": "#A4ACA9",
+      "300": "#8E9693",
+      "700": "#424846",
+      "800": "#313636",
+      "850": "#252929",
+      "900": "#1B1E1E",
+      "950": "#121414"
     },
     "nightTint": {
-      "green": "#1F3329",
-      "red": "#3A2428",
-      "purple": "#2A2540",
-      "blue": "#1C2A3A"
+      "green": "#1F2B27",
+      "red": "#352527",
+      "purple": "#26243A",
+      "blue": "#1D2632"
     },
     "nightInk": {
       "blue": "#A9C3E3",
@@ -588,45 +588,45 @@ export const womenDarkTheme = {
   },
   "semantic": {
     "background": {
-      "app": "#101815",
-      "surface": "#18221E",
-      "subtle": "#222E29"
+      "app": "#121414",
+      "surface": "#1B1E1E",
+      "subtle": "#252929"
     },
     "text": {
-      "primary": "#DDE6E1",
-      "secondary": "#A3B3AC",
+      "primary": "#E2E6E4",
+      "secondary": "#A4ACA9",
       "onPrimary": "#1E3A2E"
     },
     "border": {
-      "default": "#2C3A34",
+      "default": "#313636",
       "focus": "#ACDBC5"
     },
     "action": {
       "primary": "#ACDBC5",
-      "primarySoft": "#1F3329",
+      "primarySoft": "#1F2B27",
       "destructive": "#E8B8BE"
     },
     "feedback": {
       "success": {
         "fg": "#ACDBC5",
-        "bg": "#1F3329"
+        "bg": "#1F2B27"
       },
       "error": {
         "fg": "#E8B8BE",
-        "bg": "#3A2428"
+        "bg": "#352527"
       },
       "info": {
         "fg": "#A9C3E3",
-        "bg": "#1C2A3A"
+        "bg": "#1D2632"
       }
     },
     "accent": {
       "primary": "#A78BD6",
-      "subtle": "#2A2540"
+      "subtle": "#26243A"
     },
     "data": {
       "energy": {
-        "empty": "#3A4A43",
+        "empty": "#424846",
         "level1": "#B66A72",
         "level2": "#C99B3A",
         "level3": "#E3D3A0",
@@ -635,8 +635,8 @@ export const womenDarkTheme = {
       }
     },
     "cycle": {
-      "surface": "#18221E",
-      "border": "#2C3A34",
+      "surface": "#1B1E1E",
+      "border": "#313636",
       "confidenceHigh": "#ACDBC5",
       "confidenceMedium": "#F0C060",
       "confidenceLow": "#E8B8BE",
@@ -644,12 +644,12 @@ export const womenDarkTheme = {
     },
     "navigation": {
       "tabActive": "#ACDBC5",
-      "tabInactive": "#8FA199",
-      "tabBackground": "#18221E"
+      "tabInactive": "#8E9693",
+      "tabBackground": "#1B1E1E"
     },
     "control": {
-      "track": "#3A4A43",
-      "knob": "#DDE6E1"
+      "track": "#424846",
+      "knob": "#E2E6E4"
     },
     "overlay": {
       "scrim": "rgba(0, 0, 0, 0.65)"
@@ -751,10 +751,10 @@ export const womenDarkTheme = {
   "chart": {
     "consumer": {
       "stroke": "#ACDBC5",
-      "area": "#1F3329",
-      "grid": "#2C3A34",
-      "axis": "#A3B3AC",
-      "label": "#A3B3AC"
+      "area": "#1F2B27",
+      "grid": "#313636",
+      "axis": "#A4ACA9",
+      "label": "#A4ACA9"
     },
     "clinical": {
       "axis": "#C8D2CD",
