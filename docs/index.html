@@ -1314,6 +1314,40 @@
           <p style="font-size:12px; color:var(--text-secondary); margin:10px 0 0;">The focus ring is <code>#ACDBC5</code>, the mint of the logo. Since October 2026 the chrome, links and identity chips are the brand green, actions are ink, and everything else is Tailwind's slate.</p>
         </div>
 
+        <!-- The client flow's dark mode. Values from clientDark.* in
+             tokens/semantic/pro-app.json (night-* in the app's globals.css). -->
+        <div id="clinical-app-client-dark">
+          <h3 class="subtitle" style="margin:0 0 4px;">The client's dark mode</h3>
+          <p style="font-size:13px; color:var(--text-secondary); margin:0 0 12px; max-width:68ch;">Only the questionnaire and the anamnese a client fills through her link have a dark mode, because some clients have sensory sensitivities and a bright screen costs them. Neutral graphite, high contrast, the mint as the only accent; the selected option is filled mint with ink text, so it reads without depending on colour. It follows the system until the client presses the button beside the language, then it is her choice, kept in her browser. The backoffice stays light.</p>
+          <div style="display:flex; gap: var(--s-2); flex-wrap: wrap; margin-bottom: 12px;">
+            <div style="display:grid; gap:4px; width:96px;"><div style="height:40px; border-radius:6px; background:#121417; border:1px solid #30353C;"></div><div style="font-size:11px;">app<br><code>#121417</code></div></div>
+            <div style="display:grid; gap:4px; width:96px;"><div style="height:40px; border-radius:6px; background:#1C1F24; border:1px solid #30353C;"></div><div style="font-size:11px;">surface<br><code>#1C1F24</code></div></div>
+            <div style="display:grid; gap:4px; width:96px;"><div style="height:40px; border-radius:6px; background:#30353C;"></div><div style="font-size:11px;">border<br><code>#30353C</code></div></div>
+            <div style="display:grid; gap:4px; width:96px;"><div style="height:40px; border-radius:6px; background:#3A3F46;"></div><div style="font-size:11px;">border.strong<br><code>#3A3F46</code></div></div>
+            <div style="display:grid; gap:4px; width:96px;"><div style="height:40px; border-radius:6px; background:#F2F3F4; border:1px solid #e2e8f0;"></div><div style="font-size:11px;">text<br><code>#F2F3F4</code></div></div>
+            <div style="display:grid; gap:4px; width:96px;"><div style="height:40px; border-radius:6px; background:#B7BCC3;"></div><div style="font-size:11px;">text.muted<br><code>#B7BCC3</code></div></div>
+            <div style="display:grid; gap:4px; width:96px;"><div style="height:40px; border-radius:6px; background:#9AA0A8;"></div><div style="font-size:11px;">text.dim<br><code>#9AA0A8</code></div></div>
+            <div style="display:grid; gap:4px; width:96px;"><div style="height:40px; border-radius:6px; background:#ACDBC5;"></div><div style="font-size:11px;">action<br><code>#ACDBC5</code></div></div>
+            <div style="display:grid; gap:4px; width:96px;"><div style="height:40px; border-radius:6px; background:#0E1512;"></div><div style="font-size:11px;">onAccent<br><code>#0E1512</code></div></div>
+          </div>
+          <div style="background:#121417; border-radius:12px; padding:16px; max-width:420px;">
+            <div style="background:#1C1F24; border:1px solid #30353C; border-radius:12px; padding:18px; display:grid; gap:12px; color:#F2F3F4;">
+              <div style="font-size:12px; color:#B7BCC3;">Pergunta 1 de 90</div>
+              <div style="height:6px; border-radius:999px; background:#30353C;"><div style="width:2%; height:6px; border-radius:999px; background:#ACDBC5;"></div></div>
+              <div style="font-size:16px; font-weight:600; color:#FFFFFF;">Sente que tem dificuldade em manter conversas casuais?</div>
+              <div style="display:grid; gap:8px;">
+                <div style="border:2px solid #3A3F46; border-radius:10px; padding:10px 12px; font-size:13px; color:#E6E8EB;">Às vezes</div>
+                <div style="border:2px solid #ACDBC5; background:#ACDBC5; border-radius:10px; padding:10px 12px; font-size:13px; font-weight:600; color:#0E1512;">Frequentemente</div>
+                <div style="border:2px solid #3A3F46; border-radius:10px; padding:10px 12px; font-size:13px; color:#E6E8EB;">Sempre</div>
+              </div>
+              <div style="display:flex; justify-content:space-between;">
+                <span style="border:1px solid #3A3F46; border-radius:8px; padding:8px 14px; font-size:13px; color:#E6E8EB;">Anterior</span>
+                <span style="background:#ACDBC5; border-radius:8px; padding:8px 16px; font-size:13px; font-weight:600; color:#0E1512;">Seguinte</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
