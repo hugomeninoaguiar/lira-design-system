@@ -113,6 +113,32 @@
       "chip":   { "value": "9999px" },
       "input":  { "value": "6px" }
     },
+    "workPage": {
+      "$description": "Clinical work pages (2026-12-07, src/components/work-steps/ in lira-clinical-protocol): numbered steps in the order of the work, only the current one open, each closed step one line of status; and three looks that say who does the work in each block. Whole blocks with a border all round and a small uppercase label, not callouts, used only on work pages.",
+      "youWrite": {
+        "$description": "What the clinician types or uploads. Label \"You write\"",
+        "background": { "value": "#FFFFFF" },
+        "border":     { "value": "#0F172A", "$description": "ink, 1.5px" },
+        "label":      { "value": "#0F172A" }
+      },
+      "drafted": {
+        "$description": "Drafted by Lira, for the clinician to review: shown as text with Edit and Draft again. Label \"Drafted by Lira\", \"Edited by you\" once changed. drafted-* in globals.css",
+        "background": { "value": "#EEF6F1" },
+        "border":     { "value": "#CFE5D7" },
+        "label":      { "value": "#1F6B45" }
+      },
+      "decide": {
+        "$description": "Only the clinician decides, nothing pre-written. Lira's suggestion is a dashed choice marked \"(suggested)\" until one is recorded; the recorded choice is filled in ink. Not amber-*, which stays state.inProgress. Label \"Only you decide\". decide-* in globals.css",
+        "background":       { "value": "#FFF7E8" },
+        "border":           { "value": "#EFD8A8" },
+        "label":            { "value": "#8A5A00" },
+        "suggestionBorder": { "value": "#8A5A00", "$description": "dashed" }
+      },
+      "step": {
+        "$description": "A step: white card, slate-200 border (slate-300 and a small shadow when open); its number in a circle, slate-100, ink when open, emerald-700 with a check when done",
+        "doneNumber": { "value": "#047857" }
+      }
+    },
     "clientDark": {
       "$description": "The dark mode of the client flow only (/neuro-study: the questionnaire and the anamnese a client fills through her link), chosen on 2026-10-29 for clients with sensory sensitivities. Neutral graphite, high contrast, the brand mint as the accent (option B of the two drafted). The backoffice has no dark mode. In the app these are the night-* tokens in globals.css, and the dark: variant applies only under data-theme=\"dark\", set by ClientThemeRoot: the system's preference until the client presses the button, then her choice, kept in her browser. Not the mobile app's night scale, which is tinted; this one is neutral so the mint reads the same as in the light mode.",
       "background": {
